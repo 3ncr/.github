@@ -34,11 +34,26 @@ only the three recommended tiers (raw key, SHA3-256, Argon2id).
 | Go | [tokencrypt](https://github.com/3ncr/tokencrypt) | [![CI](https://github.com/3ncr/tokencrypt/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt/actions/workflows/test.yml) | [![Go Reference](https://pkg.go.dev/badge/github.com/3ncr/tokencrypt.svg)](https://pkg.go.dev/github.com/3ncr/tokencrypt) | Go 1.25 |
 | Node.js | [nodencrypt](https://github.com/3ncr/nodencrypt) | [![CI](https://github.com/3ncr/nodencrypt/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/nodencrypt/actions/workflows/test.yml) | [![npm](https://img.shields.io/npm/v/nodencrypt.svg)](https://www.npmjs.com/package/nodencrypt) | Node 20 |
 | PHP | [tokencrypt-php](https://github.com/3ncr/tokencrypt-php) | [![CI](https://github.com/3ncr/tokencrypt-php/actions/workflows/lint-and-test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-php/actions/workflows/lint-and-test.yml) | [![Packagist](https://poser.pugx.org/3ncr/tokencrypt-php/v/stable)](https://packagist.org/packages/3ncr/tokencrypt-php) | PHP 8.1 |
-| Python | [tokencrypt-python](https://github.com/3ncr/tokencrypt-python) | [![CI](https://github.com/3ncr/tokencrypt-python/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-python/actions/workflows/test.yml) | [![PyPI](https://img.shields.io/pypi/v/tokencrypt.svg)](https://pypi.org/project/tokencrypt/) | Python 3.9 |
-| Rust | [tokencrypt-rust](https://github.com/3ncr/tokencrypt-rust) | [![CI](https://github.com/3ncr/tokencrypt-rust/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-rust/actions/workflows/test.yml) | [![crates.io](https://img.shields.io/crates/v/tokencrypt.svg)](https://crates.io/crates/tokencrypt) | Rust 1.85 |
+| Python | [tokencrypt-python](https://github.com/3ncr/tokencrypt-python) | [![CI](https://github.com/3ncr/tokencrypt-python/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-python/actions/workflows/test.yml) | [![PyPI](https://img.shields.io/pypi/v/3ncr.svg)](https://pypi.org/project/3ncr/) | Python 3.9 |
+| Rust | [tokencrypt-rust](https://github.com/3ncr/tokencrypt-rust) | [![CI](https://github.com/3ncr/tokencrypt-rust/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-rust/actions/workflows/test.yml) | [![crates.io](https://img.shields.io/crates/v/threencr.svg)](https://crates.io/crates/threencr) | Rust 1.85 |
 | Java | [tokencrypt-java](https://github.com/3ncr/tokencrypt-java) | [![CI](https://github.com/3ncr/tokencrypt-java/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-java/actions/workflows/test.yml) | [![Maven Central](https://img.shields.io/maven-central/v/org._3ncr/tokencrypt.svg)](https://central.sonatype.com/artifact/org._3ncr/tokencrypt) | JDK 17 |
 | C# / .NET | [tokencrypt-csharp](https://github.com/3ncr/tokencrypt-csharp) | [![CI](https://github.com/3ncr/tokencrypt-csharp/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-csharp/actions/workflows/test.yml) | [![NuGet](https://img.shields.io/nuget/v/ThreeNcr.TokenCrypt.svg)](https://www.nuget.org/packages/ThreeNcr.TokenCrypt) | .NET 8 |
-| Ruby | [tokencrypt-ruby](https://github.com/3ncr/tokencrypt-ruby) | [![CI](https://github.com/3ncr/tokencrypt-ruby/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-ruby/actions/workflows/test.yml) | [![Gem](https://img.shields.io/gem/v/tokencrypt.svg)](https://rubygems.org/gems/tokencrypt) | Ruby 3.1 |
+| Ruby | [tokencrypt-ruby](https://github.com/3ncr/tokencrypt-ruby) | [![CI](https://github.com/3ncr/tokencrypt-ruby/actions/workflows/test.yml/badge.svg)](https://github.com/3ncr/tokencrypt-ruby/actions/workflows/test.yml) | [![Gem](https://img.shields.io/gem/v/3ncr.svg)](https://rubygems.org/gems/3ncr) | Ruby 3.1 |
+
+### Quick install
+
+```bash
+go get github.com/3ncr/tokencrypt
+npm install nodencrypt
+composer require 3ncr/tokencrypt-php
+pip install 3ncr           # imports as `threencr` (PyPI dist names accept digits, Python identifiers don't)
+cargo add threencr          # crates.io rejects digit-first names, so the Rust crate is `threencr`
+gem install 3ncr           # imports as `Threencr::TokenCrypt`
+```
+
+Java (Maven Central) and C# / .NET (NuGet) coordinates are pending first publish.
+
+### API
 
 Every library exposes the same two-method API:
 
